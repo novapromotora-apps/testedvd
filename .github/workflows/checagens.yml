@@ -13,4 +13,4 @@ jobs:
   checagens:
     permissions:
       contents: read
-    uses: apps-teste-carlos/regras-central/.github/workflows/checagens.yml@main
+    uses: novapromotora-apps/regras-central/.github/workflows/checagens.yml@main
